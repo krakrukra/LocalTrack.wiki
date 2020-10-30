@@ -55,25 +55,24 @@ is intended for debugging / testing and it is not reccommended for normal use.
 once per second while receiver gets valid position fixes. The main purpose  
 of this command is to make device a bit more covert in complete darkness.  
   
-5. "ENTER_DFU_MODE" command will make the device enter DFU mode next time it  
-is connected to host PC via USB, while normally it would act as USB disk.  
+5. "ENTER_DFU_MODE" command will make the device enter DFU mode next time  
+it is connected to host PC via USB, while normally it would act as USB disk.  
 To prevent repeated DFU entry config.txt file will be deleted. In order  
 to exit DFU mode you will have to put the power switch in OFF position  
 and disconnect the USB cable.  
-DFU mode is used for performing firmware upgrades in the field. For more  
-info on how to do so, visit DFU bootloader [wiki page](https://github.com/krakrukra/LocalTrack/wiki/bootloader).  
+DFU mode is used for performing firmware upgrades in the field. For  
+more info on how to do so, visit DFU bootloader [wiki page](https://github.com/krakrukra/LocalTrack/wiki/bootloader).  
   
-6. "REPORT_SPEED", "REPORT_COURSE", "REPORT_NUMSAT", "REPORT_FIXTYPE" commands  
-add additional information to each GPX trackpoint. By default all of this  
-information is omitted. If enabled, speed is reported in meters per second,  
+6. "REPORT_SPEED", "REPORT_COURSE", "REPORT_NUMSAT", "REPORT_FIXTYPE"  
+commands add additional information to each GPX trackpoint. By default, all of  
+this information is omitted. If enabled, speed is reported in meters per second,  
 course is reported in degrees relative to true north in WGS84 datum,  
 number of sattelites will show you a number (1 to 12) of sattelites used  
 to make position fix, fix type will give you a status string (2d or 3d).  
   
 7. "MASS_ERASE" command erases all the data blocks on the device which contain,  
 or have previously contained any data. The process takes just a few seconds.  
-Keep in mind, that any stored files and partition table will be lost. This  
-command is mainly intended to be a quick way to unrecoverably erase all the  
-data on the device, without having to manually overwrite all logical blocks  
-for a couple of times.  
+Keep in mind, that any stored files and partition table will be lost. This command  
+is mainly intended to be a quick way to unrecoverably erase all the data on the  
+device, without having to manually overwrite all logical blocks for a couple of times.  
   
