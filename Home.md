@@ -9,13 +9,12 @@ conversion, for example [gpsbabel](https://www.gpsbabel.org).
 Once you power the device ON with the switch, it will try to receive  
 signal from available GPS sattelites. If a valid position fix is acquired,  
 a new trackpoint will be added to current GPX track. Each GPX track  
-has a name in this format: **HH:MM:SS**, where HH is hour in 24-hour format,  
-MM is minute, SS is second of when the GPX track was started. Tracks  
-are grouped into files, with file names in this format: **YY-MM-DD.GPX**,  
+has a name in this format: **HH:MM:SS**, where HH is hour in 24-hour  
+format, MM is minute, SS is second of when the GPX track was started.  
+Tracks are grouped into files, with file names like this: **YY-MM-DD.GPX**,  
 where YY is year (since 2000), MM is a month number (from 1 to 12),  
-DD is day of month (1 to 31) of when the file was created. For example,  
-file called 21-10-05.GPX will contain all the tracks which started  
-on 5 of October, 2021.  
+DD is day of month (1 to 31) of when the file was created. So, a file  
+called 21-10-05.GPX will contain tracks which started on 5 of October, 2021.  
   
 To increase battery life, device enters sleep mode when it sees no  
 movement for 180 seconds. When this happends, current track will be  
