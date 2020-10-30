@@ -60,8 +60,6 @@ time it is connected to host PC via USB, while normally it would act as USB
 disk. To prevent repeated DFU entry config.txt file will be deleted. In order  
 to exit DFU mode you will have to put the power switch in OFF position and  
 disconnect the USB cable.  
-DFU mode is used for performing firmware upgrades in the field. For  
-more info on how to do so, visit DFU bootloader [wiki page](https://github.com/krakrukra/LocalTrack/wiki/bootloader).  
   
 6. "REPORT_SPEED", "REPORT_COURSE", "REPORT_NUMSAT", "REPORT_FIXTYPE"  
 commands add additional information to each GPX trackpoint. By default, all of  
